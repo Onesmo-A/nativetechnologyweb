@@ -1,10 +1,15 @@
 import GoogleAnalytics from "@/components/Analytics/GoogleAnalytics";
 import { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Plus_Jakarta_Sans } from "next/font/google";
 import "../styles/index.css";
 import { Providers } from "./providers";
 
-const inter = Inter({ subsets: ["latin"] });
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-jakarta",
+  display: "swap",
+});
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://nativetechnology.africa";
@@ -15,28 +20,28 @@ const orgJsonLd = {
   "@type": "Organization",
   name: "Native Technology",
   url: siteUrl,
-  logo: `${siteUrl}/images/logo/native-technology-dark.png`,
+  logo: `${siteUrl}/images/logo/native-technology-light.png`,
 };
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Native Technology | Web & Mobile Development",
+    default: "Native Technology | Enterprise Software, Mobile Apps & Cloud",
     template: "%s | Native Technology",
   },
   description:
-    "Native Technology builds web apps, mobile apps, business systems, and provides maintenance and IT consulting.",
+    "Native Technology engineers custom web platforms, mobile apps, business systems, and cloud infrastructure for modern African enterprises.",
   applicationName: "Native Technology",
   openGraph: {
     type: "website",
     url: "/",
     siteName: "Native Technology",
-    title: "Native Technology | Web & Mobile Development",
+    title: "Native Technology | Enterprise Software, Mobile Apps & Cloud",
     description:
-      "Web & mobile application development, design & product development, business systems, maintenance & support, and IT consulting.",
+      "Custom software engineering, mobile applications, POS & business automation, and 24/7 cloud infrastructure for African enterprises.",
     images: [
       {
-        url: "/images/logo/native-technology-dark.png",
+        url: "/images/logo/native-technology-light.png",
         alt: "Native Technology",
       },
       { url: "/icon.png", alt: "Native Technology logo" },
@@ -44,10 +49,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Native Technology | Web & Mobile Development",
+    title: "Native Technology | Enterprise Software, Mobile Apps & Cloud",
     description:
-      "We build modern web and mobile products, business systems, and provide maintenance & IT consulting.",
-    images: ["/images/logo/native-technology-dark.png"],
+      "Custom software engineering, mobile applications, POS & business automation, and 24/7 cloud infrastructure.",
+    images: ["/images/logo/native-technology-light.png"],
   },
   alternates: {
     canonical: "/",
@@ -65,9 +70,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html suppressHydrationWarning lang="en">
+    <html suppressHydrationWarning lang="en" className={plusJakartaSans.variable}>
       <body
-        className={`bg-white text-black antialiased dark:bg-black dark:text-white ${inter.className}`}
+        className={`bg-[#f5f7fa] text-[#0b192c] antialiased selection:bg-[#02666d]/15 selection:text-[#02666d] ${plusJakartaSans.className}`}
       >
         <Providers>
           {gaId ? <GoogleAnalytics gaId={gaId} /> : null}

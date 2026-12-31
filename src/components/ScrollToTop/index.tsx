@@ -5,8 +5,6 @@ import { useEffect, useState } from "react";
 export default function ScrollToTop() {
   const [isVisible, setIsVisible] = useState(false);
 
-  // Top: 0 takes us all the way back to the top of the page
-  // Behavior: smooth keeps it smooth!
   const scrollToTop = () => {
     window.scrollTo({
       top: 0,
@@ -15,31 +13,27 @@ export default function ScrollToTop() {
   };
 
   useEffect(() => {
-    // Button is displayed after scrolling for 500 pixels
     const toggleVisibility = () => {
-      if (window.pageYOffset > 300) {
-        setIsVisible(true);
-      } else {
-        setIsVisible(false);
-      }
+      setIsVisible(window.scrollY > 600);
     };
-
-    window.addEventListener("scroll", toggleVisibility);
-
+    window.addEventListener("scroll", toggleVisibility, { passive: true });
     return () => window.removeEventListener("scroll", toggleVisibility);
   }, []);
 
+  if (!isVisible) return null;
+
   return (
-    <div className="fixed right-8 bottom-8 z-99">
-      {isVisible && (
-        <div
-          onClick={scrollToTop}
-          aria-label="scroll to top"
-          className="bg-primary/80 hover:shadow-signUp flex h-10 w-10 cursor-pointer items-center justify-center rounded-md text-white shadow-md transition duration-300 ease-in-out"
-        >
-          <span className="mt-[6px] h-3 w-3 rotate-45 border-t border-l border-white"></span>
-        </div>
-      )}
+    <div className="fixed bottom-4 right-4 z-50 sm:bottom-6 sm:right-6">
+      <button
+        type="button"
+        onClick={scrollToTop}
+        aria-label="Scroll to top"
+        className="flex h-9 w-9 items-center justify-center rounded-full border border-[#d6e0ea] bg-white/90 text-[#0b192c] shadow-[0_6px_18px_rgba(11,25,44,0.12)] backdrop-blur-sm transition-all hover:border-[#0b192c] hover:bg-[#0b192c] hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#02666d] focus-visible:ring-offset-2 sm:h-10 sm:w-10"
+      >
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M18 15l-6-6-6 6" />
+        </svg>
+      </button>
     </div>
   );
 }

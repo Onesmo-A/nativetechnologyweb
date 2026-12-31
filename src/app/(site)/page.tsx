@@ -1,39 +1,28 @@
-import Blog from "@/components/Blog";
-import Brands from "@/components/Brands";
 import ScrollUp from "@/components/Common/ScrollUp";
-import Contact from "@/components/Contact";
-import Features from "@/components/Features";
+import CtaBanner from "@/components/CtaBanner";
 import Hero from "@/components/Hero";
-import Testimonials from "@/components/Testimonials";
-import Team from "@/components/Team";
-import Video from "@/components/Video";
-import WorkProcess from "@/components/WorkProcess";
-import Works from "@/components/Works";
+import PricingSection from "@/components/PricingSection";
+import SelectedWork from "@/components/SelectedWork";
+import ServicesBento from "@/components/ServicesBento";
 import { Metadata } from "next";
-import { getHeroSlidesPublic } from "@/lib/publicContent";
 
 export const metadata: Metadata = {
-  title: "Native Technology | Web & Mobile Development",
+  title: {
+    absolute: "Native Technology | Enterprise Software, Mobile Apps & Cloud",
+  },
   description:
-    "Native Technology builds web apps, mobile apps, business systems, and provides maintenance and IT consulting.",
-  // other metadata
+    "Custom software engineering, mobile applications, business automation, and 24/7 cloud infrastructure built for modern African enterprises.",
 };
 
-export default async function Home() {
-  const heroSlides = await getHeroSlidesPublic();
+export default function Home() {
   return (
-    <>
+    <main className="bg-[#f5f7fa]">
       <ScrollUp />
-      <Hero slides={heroSlides ?? undefined} />
-      <Video />
-      <Brands />
-      <Features />
-      <Works />
-      <WorkProcess />
-      <Testimonials />
-      <Team />
-      <Blog />
-      <Contact />
-    </>
+      <Hero />
+      <ServicesBento />
+      <SelectedWork />
+      <PricingSection />
+      <CtaBanner />
+    </main>
   );
 }
