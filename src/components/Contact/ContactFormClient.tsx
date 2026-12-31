@@ -64,7 +64,7 @@ export default function ContactFormClient({
             <span aria-hidden="true">&rarr;</span>
           </a>
           <a
-            href={`mailto:onesmoalexander@gmail.com?subject=${encodeURIComponent(
+            href={`mailto:nativetechnology53@gmail.com?subject=${encodeURIComponent(
               `${selectedPlanLabel} — ${name}`,
             )}&body=${encodeURIComponent(message)}`}
             className="inline-flex items-center justify-center rounded-full border border-[#d3dde8] bg-white px-6 py-3 text-[13.5px] font-semibold text-[#0b192c] transition-colors hover:border-[#0b192c]"

@@ -67,10 +67,10 @@ export default async function ContactPage({
                       Email
                     </div>
                     <a
-                      href="mailto:onesmoalexander@gmail.com"
+                      href="mailto:nativetechnology53@gmail.com"
                       className="font-semibold text-[#0b192c] hover:text-[#02666d]"
                     >
-                      onesmoalexander@gmail.com
+                      nativetechnology53@gmail.com
                     </a>
                   </div>
                 </li>

@@ -22,14 +22,14 @@ const Footer = () => {
             <ul className="mt-6 space-y-2.5 text-[13px] text-[#5b6778]">
               <li>
                 <a
-                  href="mailto:onesmoalexander@gmail.com"
+                  href="mailto:nativetechnology53@gmail.com"
                   className="inline-flex items-center gap-2.5 transition-colors hover:text-[#02666d]"
                 >
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" className="shrink-0 text-[#64748b]">
                     <rect x="3" y="5" width="18" height="14" rx="2" />
                     <path d="M3 7l9 6 9-6" />
                   </svg>
-                  <span>onesmoalexander@gmail.com</span>
+                  <span>nativetechnology53@gmail.com</span>
                 </a>
               </li>
               <li>

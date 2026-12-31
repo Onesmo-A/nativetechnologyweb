@@ -63,14 +63,14 @@ const CtaBanner = () => {
               </a>
 
               <a
-                href="mailto:onesmoalexander@gmail.com"
+                href="mailto:nativetechnology53@gmail.com"
                 className="inline-flex items-center gap-2.5 text-[14px] font-medium text-[#cbd5e1] transition-colors hover:text-white"
               >
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="text-[#94a3b8]">
                   <rect x="3" y="5" width="18" height="14" rx="2" />
                   <path d="M3 7l9 6 9-6" />
                 </svg>
-                <span>onesmoalexander@gmail.com</span>
+                <span>nativetechnology53@gmail.com</span>
               </a>
             </div>
           </div>
