@@ -301,7 +301,7 @@ const SelectedWork = () => {
                 DERMS Portal
               </h3>
               <p className="mt-1 text-[13.5px] text-[#5b6778]">
-                District results
+                Examination Results Portal
               </p>
             </div>
 
@@ -312,7 +312,7 @@ const SelectedWork = () => {
                 <div className="flex items-center gap-2 border-b border-[#eef2f6] bg-white px-3.5 py-2.5">
                   <BrandNMark className="h-3.5 w-4" />
                   <span className="text-[11px] font-bold text-[#0b192c]">
-                    District Results
+                    Examination Results Portal
                   </span>
                 </div>
 

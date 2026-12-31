@@ -70,7 +70,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html suppressHydrationWarning lang="en" className={plusJakartaSans.variable}>
+    <html
+      suppressHydrationWarning
+      lang="en"
+      data-scroll-behavior="smooth"
+      className={plusJakartaSans.variable}
+    >
       <body
         className={`bg-[#f5f7fa] text-[#0b192c] antialiased selection:bg-[#02666d]/15 selection:text-[#02666d] ${plusJakartaSans.className}`}
       >

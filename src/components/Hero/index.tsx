@@ -544,7 +544,7 @@ const PARTNER_LOGOS: PartnerItem[] = [
   {
     name: "WICOL Company",
     image: "/images/brands/client-06.png",
-    imageClassName: "h-7 w-12 object-contain",
+    imageClassName: "h-6 w-auto max-w-[78px] object-contain",
   },
   {
     name: "Delphine Company",
