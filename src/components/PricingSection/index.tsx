@@ -36,7 +36,8 @@ const PLANS = [
     featured: true,
     badge: "POPULAR",
     ctaLabel: "Book a Demo",
-    ctaHref: "/contact?plan=apps",
+    ctaHref:
+      "https://wa.me/255743331626?text=Hello%2C%20I%27d%20like%20to%20book%20a%20demo%20for%20mobile%20and%20business%20apps.",
     features: [
       "iOS, Android & web applications",
       "POS & business automation systems",
@@ -222,8 +223,10 @@ const PricingSection = () => {
                 {/* CTA Button */}
                 <div className="mt-9">
                   {plan.featured ? (
-                    <Link
+                    <a
                       href={plan.ctaHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="group flex w-full items-center justify-between rounded-full bg-[#0b192c] py-2 pl-6 pr-2 text-[14px] font-semibold text-white shadow-[0_10px_22px_rgba(11,25,44,0.16)] transition-all hover:bg-[#132944]"
                     >
                       <span>{plan.ctaLabel}</span>
@@ -232,7 +235,7 @@ const PricingSection = () => {
                           <path d="M5 12h14M13 6l6 6-6 6" />
                         </svg>
                       </span>
-                    </Link>
+                    </a>
                   ) : (
                     <Link
                       href={plan.ctaHref}

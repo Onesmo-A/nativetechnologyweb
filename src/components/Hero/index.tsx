@@ -634,8 +634,10 @@ const Hero = ({ slides: _slides }: { slides?: HeroSlideInput[] }) => {
             </p>
 
             <div className="mt-7">
-              <Link
-                href="/contact"
+              <a
+                href="https://wa.me/255743331626?text=Hello%2C%20I%27d%20like%20to%20book%20a%20demo."
+                target="_blank"
+                rel="noopener noreferrer"
                 className="group inline-flex items-center gap-3.5 rounded-full bg-[#0b192c] py-1.5 pl-5 pr-1.5 text-[14px] font-semibold text-white shadow-[0_10px_24px_rgba(11,25,44,0.16)] transition-all hover:bg-[#132944] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#02666d] focus-visible:ring-offset-2"
               >
                 <span>Book a Demo</span>
@@ -644,7 +646,7 @@ const Hero = ({ slides: _slides }: { slides?: HeroSlideInput[] }) => {
                     <path d="M5 12h14M13 6l6 6-6 6" />
                   </svg>
                 </span>
-              </Link>
+              </a>
             </div>
 
             {/* Social Proof Row */}

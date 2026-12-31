@@ -1,6 +1,19 @@
+"use client";
+
+import type { FormEvent } from "react";
 import NewsLatterBox from "./NewsLatterBox";
 
 const Contact = () => {
+  const sendToWhatsApp = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    const form = new FormData(event.currentTarget);
+    const name = String(form.get("name") ?? "").trim();
+    const email = String(form.get("email") ?? "").trim();
+    const message = String(form.get("message") ?? "").trim();
+    const text = `Hello, my name is ${name}. Email: ${email}. Message: ${message}`;
+    window.open(`https://wa.me/255743331626?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+  };
+
   return (
     <section id="contact" className="overflow-hidden py-16 md:py-20 lg:py-28">
       <div className="container">
@@ -17,7 +30,7 @@ const Contact = () => {
                 Tell us about your project. We’ll reply with next steps and a
                 clear plan.
               </p>
-              <form>
+              <form onSubmit={sendToWhatsApp}>
                 <div className="-mx-4 flex flex-wrap">
                   <div className="w-full px-4 md:w-1/2">
                     <div className="mb-8">
@@ -29,6 +42,8 @@ const Contact = () => {
                       </label>
                       <input
                         type="text"
+                        name="name"
+                        required
                         placeholder="Enter your name"
                         className="border-stroke w-full rounded-xs border bg-[#f8f8f8] px-6 py-3 text-base text-body-color outline-hidden focus:border-primary dark:border-transparent dark:bg-[#2C303B] dark:text-body-color-dark dark:shadow-two dark:focus:border-primary dark:focus:shadow-none"
                       />
@@ -44,6 +59,8 @@ const Contact = () => {
                       </label>
                       <input
                         type="email"
+                        name="email"
+                        required
                         placeholder="Enter your email"
                         className="border-stroke w-full rounded-xs border bg-[#f8f8f8] px-6 py-3 text-base text-body-color outline-hidden focus:border-primary dark:border-transparent dark:bg-[#2C303B] dark:text-body-color-dark dark:shadow-two dark:focus:border-primary dark:focus:shadow-none"
                       />
@@ -59,6 +76,7 @@ const Contact = () => {
                       </label>
                       <textarea
                         name="message"
+                        required
                         rows={5}
                         placeholder="Tell us what you want to build…"
                         className="border-stroke w-full resize-none rounded-xs border bg-[#f8f8f8] px-6 py-3 text-base text-body-color outline-hidden focus:border-primary dark:border-transparent dark:bg-[#2C303B] dark:text-body-color-dark dark:shadow-two dark:focus:border-primary dark:focus:shadow-none"

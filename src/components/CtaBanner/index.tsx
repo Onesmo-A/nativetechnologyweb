@@ -48,8 +48,10 @@ const CtaBanner = () => {
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-6">
-              <Link
-                href="/contact"
+              <a
+                href="https://wa.me/255743331626?text=Hello%2C%20I%27d%20like%20to%20book%20a%20demo."
+                target="_blank"
+                rel="noopener noreferrer"
                 className="group inline-flex items-center gap-3.5 rounded-full bg-white py-1.5 pl-6 pr-1.5 text-[14px] font-semibold text-[#0b192c] shadow-[0_8px_24px_rgba(0,0,0,0.2)] transition-all hover:bg-[#f1f5f9] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#149da3] focus-visible:ring-offset-2 focus-visible:ring-offset-[#091727]"
               >
                 <span>Book a Demo</span>
@@ -58,7 +60,7 @@ const CtaBanner = () => {
                     <path d="M5 12h14M13 6l6 6-6 6" />
                   </svg>
                 </span>
-              </Link>
+              </a>
 
               <a
                 href="mailto:onesmoalexander@gmail.com"
